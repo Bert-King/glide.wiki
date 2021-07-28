@@ -3,6 +3,11 @@
 
 
 ```java
+/**
+ * 抽象(模板)类 StateVerifier 定义了两个抽象方法
+ * 1. throwIfRecycled()
+ * 2. setRecycled()
+ */
 public abstract class StateVerifier {
 
   /**
@@ -14,6 +19,7 @@ public abstract class StateVerifier {
   /** Sets whether or not our object is recycled. */
   abstract void setRecycled(boolean isRecycled);
 
+  // 具体的实现类：DefaultStateVerifier
   private static class DefaultStateVerifier extends StateVerifier {
     private volatile boolean isReleased;
 
@@ -33,6 +39,7 @@ public abstract class StateVerifier {
     }
   }
 
+  // 具体的实现类：DebugStateVerifier
   private static class DebugStateVerifier extends StateVerifier {
     // Keeps track of the stack trace where our state was set to recycled.
     private volatile RuntimeException recycledAtStackTraceException;
