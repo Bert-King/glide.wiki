@@ -1,8 +1,9 @@
 [StateVerifier](https://github.com/Bert-King/glide/blob/master/library/src/main/java/com/bumptech/glide/util/pool/StateVerifier.java)
 
-[模板模式(Template Pattern)讲解一](https://www.runoob.com/design-pattern/template-pattern.html)
 
-[模板模式(Template Pattern)讲解二](http://c.biancheng.net/view/1376.html)
+[模板模式(Template Pattern)讲解一](http://c.biancheng.net/view/1376.html)
+
+[模板模式(Template Pattern)讲解二](https://www.runoob.com/design-pattern/template-pattern.html)
 
 [模板模式(Template Pattern)讲解三](https://refactoringguru.cn/design-patterns/catalog)
 
