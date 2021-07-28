@@ -67,3 +67,4 @@ public abstract class StateVerifier {
 }
 
 ```
+![StateVerifier的UML](https://github.com/Bert-King/glide/blob/master/WX20210728-173020.png)
