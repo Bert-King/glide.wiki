@@ -9,6 +9,7 @@
  * 2. setRecycled()
  */
 public abstract class StateVerifier {
+  // 省略无关代码...
 
   /**
    * Throws an exception if we believe our object is recycled and inactive (i.e. is currently in an
